@@ -1,0 +1,234 @@
+{
+    "$id" : "dvrk-system.schema.json",
+    "$version" : 1,
+    "IOs" : 
+    [
+        {
+            "name" : "io",
+            "port" : "fw",
+            "protocol" : "sequential-read-write"
+        }
+    ],
+    "arms" : 
+    [
+        {
+            "IO" : "io",
+            "IO_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/sawRobotIO1394-MTMR-64623.xml",
+            "IO_gripper_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/sawRobotIO1394-MTMR-gripper-64623.xml",
+            "arm_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/MTMR-64623.json",
+            "base_frame" : 
+            {
+                "reference_frame" : "HRSV",
+                "transform" : 
+                [
+                    [
+                        -1.0,
+                        -8.6595605623549378e-17,
+                        8.6595605623549378e-17,
+                        0.0
+                    ],
+                    [
+                        3.0814879110195774e-32,
+                        0.70710678118654735,
+                        0.70710678118654768,
+                        0.40000000000000002
+                    ],
+                    [
+                        -1.2246467991473539e-16,
+                        0.70710678118654768,
+                        -0.70710678118654746,
+                        0.47499999999999998
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            },
+            "name" : "MTMR",
+            "serial" : "64623",
+            "type" : "MTM"
+        },
+        {
+            "IO" : "io",
+            "IO_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/sawRobotIO1394-PSM1-31521.xml",
+            "arm_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/PSM1-31521.json",
+            "base_frame" : 
+            {
+                "reference_frame" : "ECM",
+                "transform" : 
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        -0.70710678118654746,
+                        0.70710678118654768,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        -0.70710678118654768,
+                        -0.70710678118654746,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            },
+            "name" : "PSM1",
+            "serial" : "31521",
+            "type" : "PSM"
+        },
+        {
+            "IO" : "io",
+            "IO_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/sawRobotIO1394-MTML-31183.xml",
+            "IO_gripper_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/sawRobotIO1394-MTML-gripper-31183.xml",
+            "arm_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/MTML-31183.json",
+            "base_frame" : 
+            {
+                "reference_frame" : "HRSV",
+                "transform" : 
+                [
+                    [
+                        -1.0,
+                        -8.6595605623549378e-17,
+                        8.6595605623549378e-17,
+                        0.0
+                    ],
+                    [
+                        3.0814879110195774e-32,
+                        0.70710678118654735,
+                        0.70710678118654768,
+                        0.40000000000000002
+                    ],
+                    [
+                        -1.2246467991473539e-16,
+                        0.70710678118654768,
+                        -0.70710678118654746,
+                        0.47499999999999998
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            },
+            "name" : "MTML",
+            "serial" : "31183",
+            "type" : "MTM"
+        },
+        {
+            "IO" : "io",
+            "IO_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/sawRobotIO1394-ECM-61978.xml",
+            "arm_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/ECM-61978.json",
+            "name" : "ECM",
+            "serial" : "61978",
+            "type" : "ECM"
+        },
+        {
+            "IO" : "io",
+            "IO_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/sawRobotIO1394-PSM2-23172.xml",
+            "arm_file" : "/home/careslab/ros2_ws/src/dvrk/dvrk_config_wsu/wsu-daVinci/PSM2-23172.json",
+            "base_frame" : 
+            {
+                "reference_frame" : "ECM",
+                "transform" : 
+                [
+                    [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        -0.70710678118654746,
+                        0.70710678118654768,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        -0.70710678118654768,
+                        -0.70710678118654746,
+                        0.0
+                    ],
+                    [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                ]
+            },
+            "name" : "PSM2",
+            "serial" : "23172",
+            "type" : "PSM"
+        }
+    ],
+    "consoles" : 
+    [
+        {
+            "IO_pedals" : 
+            {
+                "IO" : "io",
+                "IO_file" : "io/sawRobotIO1394-MTML-foot-pedals.xml"
+            },
+            "input_type" : "PEDALS_ONLY",
+            "name" : "Console",
+            "teleop_ECMs" : 
+            [
+                {
+                    "ECM" : "ECM",
+                    "MTML" : "MTMR",
+                    "MTMR" : "MTML",
+                    "configure_parameter" : 
+                    {
+                        "scale" : 0.5
+                    }
+                }
+            ],
+            "teleop_PSMs" : 
+            [
+                {
+                    "MTM" : "MTMR",
+                    "PSM" : "PSM1",
+                    "PSM_base_frame" : 
+                    {
+                        "component" : "ECM",
+                        "interface" : "Arm"
+                    },
+                    "configure_parameter" : 
+                    {
+                        "scale" : 0.5
+                    }
+                },
+                {
+                    "MTM" : "MTML",
+                    "PSM" : "PSM2",
+                    "PSM_base_frame" : 
+                    {
+                        "component" : "ECM",
+                        "interface" : "Arm"
+                    },
+                    "configure_parameter" : 
+                    {
+                        "scale" : 0.5
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,131 @@
+<?xml version="1.0"?>
+<Config Version="5">
+  <Robot Name="PSM1" HardwareVersion="QLA1" NumOfActuator="7" NumOfJoint="7" SN="31521">
+    <Actuator ActuatorID="0" AxisID="0" BoardID="6" Type="Revolute">
+      <Drive>
+        <AmpsToBits Offset="32741" Scale="-5242.8800"/>
+        <BitsToFeedbackAmps Offset="6.236287" Scale="-0.000190735"/>
+        <NmToAmps Scale="0.4040893846"/>
+        <MaxCurrent Unit="A" Value="1.340"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="-0.000442477876106" Unit="deg"/>
+        <PositionLimitsSoft Lower="-91.0" Upper="91.0" Unit="deg"/>
+      </Encoder>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="100.53117473" Scale="-43.632938202319664" Unit="deg"/>
+      </AnalogIn>
+    </Actuator>
+    <Actuator ActuatorID="1" AxisID="1" BoardID="6" Type="Revolute">
+      <Drive>
+        <AmpsToBits Offset="33034" Scale="-5242.8800"/>
+        <BitsToFeedbackAmps Offset="6.293446" Scale="-0.000190735"/>
+        <NmToAmps Scale="0.4040893846"/>
+        <MaxCurrent Unit="A" Value="1.340"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="-0.000442477876106" Unit="deg"/>
+        <PositionLimitsSoft Lower="-53.0" Upper="53.0" Unit="deg"/>
+      </Encoder>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="67.68350434" Scale="-29.047768005273817" Unit="deg"/>
+      </AnalogIn>
+    </Actuator>
+    <Actuator ActuatorID="2" AxisID="2" BoardID="6" Type="Prismatic">
+      <Drive>
+        <AmpsToBits Offset="32891" Scale="5242.8800"/>
+        <BitsToFeedbackAmps Offset="-6.265760" Scale=" 0.000190735"/>
+        <NmToAmps Scale="0.0678284321"/>
+        <MaxCurrent Unit="A" Value="0.670"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="0.001296293820559" Unit="mm"/>
+        <PositionLimitsSoft Lower="0.0" Upper="240.0" Unit="mm"/>
+      </Encoder>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="-13.33400571" Scale="59.00665676043041" Unit="mm"/>
+      </AnalogIn>
+    </Actuator>
+    <Actuator ActuatorID="3" AxisID="3" BoardID="6" Type="Revolute">
+      <Drive>
+        <AmpsToBits Offset="32982" Scale="-5242.8800"/>
+        <BitsToFeedbackAmps Offset="6.267814" Scale="-0.000190735"/>
+        <NmToAmps Scale="1.9497053995"/>
+        <MaxCurrent Unit="A" Value="0.670"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="-0.007685738684885" Unit="deg"/>
+        <PositionLimitsSoft Lower="-174.0" Upper="174.0" Unit="deg"/>
+      </Encoder>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="178.26900098008792" Scale="-78.6731641606779" Unit="deg"/>
+      </AnalogIn>
+    </Actuator>
+    <Actuator ActuatorID="4" AxisID="0" BoardID="7" Type="Revolute">
+      <Drive>
+        <AmpsToBits Offset="32840" Scale="-5242.8800"/>
+        <BitsToFeedbackAmps Offset="6.241171" Scale="-0.000190735"/>
+        <NmToAmps Scale="1.9497053995"/>
+        <MaxCurrent Unit="A" Value="0.670"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="-0.007685738684885" Unit="deg"/>
+        <PositionLimitsSoft Lower="-174.0" Upper="174.0" Unit="deg"/>
+      </Encoder>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="176.6313639187205" Scale="-78.61788378783659" Unit="deg"/>
+      </AnalogIn>
+    </Actuator>
+    <Actuator ActuatorID="5" AxisID="1" BoardID="7" Type="Revolute">
+      <Drive>
+        <AmpsToBits Offset="32906" Scale="5242.8800"/>
+        <BitsToFeedbackAmps Offset="-6.267058" Scale=" 0.000190735"/>
+        <NmToAmps Scale="1.9497053995"/>
+        <MaxCurrent Unit="A" Value="0.670"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="0.007685738684885" Unit="deg"/>
+        <PositionLimitsSoft Lower="-174.0" Upper="174.0" Unit="deg"/>
+      </Encoder>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="178.83941062686327" Scale="-78.76459339254734" Unit="deg"/>
+      </AnalogIn>
+    </Actuator>
+    <Actuator ActuatorID="6" AxisID="2" BoardID="7" Type="Revolute">
+      <Drive>
+        <AmpsToBits Offset="32906" Scale="5242.8800"/>
+        <BitsToFeedbackAmps Offset="-6.255366" Scale=" 0.000190735"/>
+        <NmToAmps Scale="1.9497053995"/>
+        <MaxCurrent Unit="A" Value="0.670"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="0.007685738684885" Unit="deg"/>
+        <PositionLimitsSoft Lower="-174.0" Upper="174.0" Unit="deg"/>
+      </Encoder>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="179.48802387025137" Scale="-78.72915795767771" Unit="deg"/>
+      </AnalogIn>
+    </Actuator>
+    <Potentiometers>
+      <Tolerance Axis="0" Distance="5.0" Latency="0.01" Unit="deg"/>
+      <Tolerance Axis="1" Distance="5.0" Latency="0.01" Unit="deg"/>
+      <Tolerance Axis="2" Distance="5.0" Latency="0.01" Unit="mm"/>
+      <Tolerance Axis="3" Distance="5.0" Latency="0.01" Unit="deg"/>
+      <Tolerance Axis="4" Distance="5.0" Latency="0.01" Unit="deg"/>
+      <Tolerance Axis="5" Distance="5.0" Latency="0.01" Unit="deg"/>
+      <Tolerance Axis="6" Distance="5.0" Latency="0.01" Unit="deg"/>
+    </Potentiometers>
+  </Robot>
+  <DallasChip BoardID="7" Name="PSM1_dallas"/>
+  <DigitalIn BitID="0" BoardID="6" Debounce="0.2" Name="PSM1_SUJ_clutch" Pressed="1" Trigger="all"/>
+  <DigitalIn BitID="2" BoardID="6" Debounce="0.2" Name="PSM1_arm_clutch" Pressed="1" Trigger="all"/>
+  <DigitalIn BitID="7" BoardID="7" Debounce="0.2" Name="PSM1_tool" Pressed="1" Trigger="all"/>
+  <DigitalIn BitID="10" BoardID="7" Debounce="0.2" Name="PSM1_adapter" Pressed="1" Trigger="all"/>
+</Config>

@@ -1,0 +1,270 @@
+{
+   "DallasChips" : null,
+   "DigitalInputs" : [
+      {
+         "BitID" : 0,
+         "BoardID" : 4,
+         "DebounceThreshold" : 0.20000000000000001,
+         "DebounceThresholdClick" : 0.040000000000000008,
+         "Name" : "ECM_arm_clutch",
+         "PressedValue" : true,
+         "SkipFirstRun" : false,
+         "TriggerWhenPressed" : true,
+         "TriggerWhenReleased" : true
+      },
+      {
+         "BitID" : 2,
+         "BoardID" : 4,
+         "DebounceThreshold" : 0.20000000000000001,
+         "DebounceThresholdClick" : 0.040000000000000008,
+         "Name" : "ECM_SUJ_clutch",
+         "PressedValue" : true,
+         "SkipFirstRun" : false,
+         "TriggerWhenPressed" : true,
+         "TriggerWhenReleased" : true
+      }
+   ],
+   "DigitalOutputs" : null,
+   "Robots" : [
+      {
+         "Actuators" : [
+            {
+               "AxisID" : 0,
+               "BoardID" : 4,
+               "Drive" : {
+                  "BitsToCurrent" : {
+                     "Offset" : -6.2834770000000004,
+                     "Scale" : 0.00019073500000000001,
+                     "Unit" : ""
+                  },
+                  "CurrentCommandLimit" : 0.94299999999999995,
+                  "CurrentToBits" : {
+                     "Offset" : 33140.0,
+                     "Scale" : 5242.8800000000001,
+                     "Unit" : ""
+                  },
+                  "EffortToCurrent" : {
+                     "Offset" : 0.0,
+                     "Scale" : 0.035014005600000002,
+                     "Unit" : ""
+                  }
+               },
+               "Encoder" : {
+                  "BitsToPosition" : {
+                     "Offset" : 0.0,
+                     "Scale" : 0.00037500000000000001,
+                     "Unit" : "deg"
+                  },
+                  "PositionLimitsSoft" : {
+                     "Lower" : -90.0,
+                     "Unit" : "deg",
+                     "Upper" : 90.0
+                  },
+                  "VelocitySource" : "FIRMWARE"
+               },
+               "JointType" : "REVOLUTE",
+               "Pot" : {
+                  "BitsToVoltage" : {
+                     "Offset" : 0.0,
+                     "Scale" : 6.866455078125e-05,
+                     "Unit" : ""
+                  },
+                  "LookupTable" : null,
+                  "SensorToPosition" : {
+                     "Offset" : -132.51940844000001,
+                     "Scale" : 59.4531566,
+                     "Unit" : "deg"
+                  },
+                  "Type" : 1
+               }
+            },
+            {
+               "AxisID" : 1,
+               "BoardID" : 4,
+               "Drive" : {
+                  "BitsToCurrent" : {
+                     "Offset" : -6.2190159999999999,
+                     "Scale" : 0.00019073500000000001,
+                     "Unit" : ""
+                  },
+                  "CurrentCommandLimit" : 0.94299999999999995,
+                  "CurrentToBits" : {
+                     "Offset" : 32690.0,
+                     "Scale" : 5242.8800000000001,
+                     "Unit" : ""
+                  },
+                  "EffortToCurrent" : {
+                     "Offset" : 0.0,
+                     "Scale" : 0.035014005600000002,
+                     "Unit" : ""
+                  }
+               },
+               "Encoder" : {
+                  "BitsToPosition" : {
+                     "Offset" : 0.0,
+                     "Scale" : 0.00037500000000000001,
+                     "Unit" : "deg"
+                  },
+                  "PositionLimitsSoft" : {
+                     "Lower" : -45.0,
+                     "Unit" : "deg",
+                     "Upper" : 64.0
+                  },
+                  "VelocitySource" : "FIRMWARE"
+               },
+               "JointType" : "REVOLUTE",
+               "Pot" : {
+                  "BitsToVoltage" : {
+                     "Offset" : 0.0,
+                     "Scale" : 6.866455078125e-05,
+                     "Unit" : ""
+                  },
+                  "LookupTable" : null,
+                  "SensorToPosition" : {
+                     "Offset" : -78.071229160000001,
+                     "Scale" : 38.65185305,
+                     "Unit" : "deg"
+                  },
+                  "Type" : 1
+               }
+            },
+            {
+               "AxisID" : 2,
+               "BoardID" : 4,
+               "Drive" : {
+                  "BitsToCurrent" : {
+                     "Offset" : 6.2920150000000001,
+                     "Scale" : -0.00019073500000000001,
+                     "Unit" : ""
+                  },
+                  "CurrentCommandLimit" : 0.67000000000000004,
+                  "CurrentToBits" : {
+                     "Offset" : 33326.0,
+                     "Scale" : -5242.8800000000001,
+                     "Unit" : ""
+                  },
+                  "EffortToCurrent" : {
+                     "Offset" : 0.0,
+                     "Scale" : 0.0083065798999999996,
+                     "Unit" : ""
+                  }
+               },
+               "Encoder" : {
+                  "BitsToPosition" : {
+                     "Offset" : 0.0,
+                     "Scale" : -0.0035718765349,
+                     "Unit" : "mm"
+                  },
+                  "PositionLimitsSoft" : {
+                     "Lower" : 0.0,
+                     "Unit" : "mm",
+                     "Upper" : 255.0
+                  },
+                  "VelocitySource" : "FIRMWARE"
+               },
+               "JointType" : "PRISMATIC",
+               "Pot" : {
+                  "BitsToVoltage" : {
+                     "Offset" : 0.0,
+                     "Scale" : 6.866455078125e-05,
+                     "Unit" : ""
+                  },
+                  "LookupTable" : null,
+                  "SensorToPosition" : {
+                     "Offset" : 422.42018103999999,
+                     "Scale" : -128.89662412999999,
+                     "Unit" : "mm"
+                  },
+                  "Type" : 1
+               }
+            },
+            {
+               "AxisID" : 3,
+               "BoardID" : 4,
+               "Drive" : {
+                  "BitsToCurrent" : {
+                     "Offset" : -6.2182110000000002,
+                     "Scale" : 0.00019073500000000001,
+                     "Unit" : ""
+                  },
+                  "CurrentCommandLimit" : 0.58999999999999997,
+                  "CurrentToBits" : {
+                     "Offset" : 32698.0,
+                     "Scale" : 5242.8800000000001,
+                     "Unit" : ""
+                  },
+                  "EffortToCurrent" : {
+                     "Offset" : 0.0,
+                     "Scale" : 0.67306414130000003,
+                     "Unit" : ""
+                  }
+               },
+               "Encoder" : {
+                  "BitsToPosition" : {
+                     "Offset" : 0.0,
+                     "Scale" : 0.018740629685156999,
+                     "Unit" : "deg"
+                  },
+                  "PositionLimitsSoft" : {
+                     "Lower" : -89.0,
+                     "Unit" : "deg",
+                     "Upper" : 89.0
+                  },
+                  "VelocitySource" : "FIRMWARE"
+               },
+               "JointType" : "REVOLUTE",
+               "Pot" : {
+                  "BitsToVoltage" : {
+                     "Offset" : 0.0,
+                     "Scale" : 6.866455078125e-05,
+                     "Unit" : ""
+                  },
+                  "LookupTable" : null,
+                  "SensorToPosition" : {
+                     "Offset" : 99.052943619999994,
+                     "Scale" : -44.682176300000002,
+                     "Unit" : "deg"
+                  },
+                  "Type" : 1
+               }
+            }
+         ],
+         "HardwareVersion" : "QLA1",
+         "HasEncoderPreload" : true,
+         "Name" : "ECM",
+         "NumberOfActuators" : 4,
+         "NumberOfBrakes" : 3,
+         "OnlyIO" : false,
+         "PotCoupling" : {
+            "ActuatorToJointEffort" : null,
+            "ActuatorToJointPosition" : null,
+            "JointToActuatorEffort" : null,
+            "JointToActuatorPosition" : null
+         },
+         "PotTolerances" : [
+            {
+               "AxisID" : 0,
+               "Distance" : 0.087266462599716474,
+               "Latency" : 0.01
+            },
+            {
+               "AxisID" : 1,
+               "Distance" : 0.087266462599716474,
+               "Latency" : 0.01
+            },
+            {
+               "AxisID" : 2,
+               "Distance" : 0.0050000000000000001,
+               "Latency" : 0.01
+            },
+            {
+               "AxisID" : 3,
+               "Distance" : 0.087266462599716474,
+               "Latency" : 0.01
+            }
+         ],
+         "SerialNumber" : "61978"
+      }
+   ]
+}
+

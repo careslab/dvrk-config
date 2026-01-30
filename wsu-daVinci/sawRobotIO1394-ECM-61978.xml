@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<Config Version="5">
+  <Robot Name="ECM" HardwareVersion="QLA1" NumOfActuator="4" NumOfJoint="4" SN="61978">
+    <Actuator ActuatorID="0" AxisID="0" BoardID="4" Type="Revolute">
+      <Drive>
+        <AmpsToBits Offset="33140" Scale="5242.8800"/>
+        <BitsToFeedbackAmps Offset="-6.283477" Scale=" 0.000190735"/>
+        <NmToAmps Scale="0.0350140056"/>
+        <MaxCurrent Unit="A" Value="0.943"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="0.000375000000000" Unit="deg"/>
+        <PositionLimitsSoft Lower="-90.0" Upper="90.0" Unit="deg"/>
+      </Encoder>
+      <AnalogBrake AxisID="0" BoardID="5">
+        <AmpsToBits Offset="33047" Scale="5242.88"/>
+        <BitsToFeedbackAmps Offset="-6.273744" Scale="0.00019073486328125"/>
+        <MaxCurrent Unit="A" Value="0.25"/>
+        <ReleaseCurrent Unit="A" Value="0.25"/>
+        <ReleaseTime Unit="s" Value="2"/>
+        <ReleasedCurrent Unit="A" Value="0.08"/>
+        <EngagedCurrent Unit="A" Value="0.0"/>
+      </AnalogBrake>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="-132.51940844" Scale="59.45315660" Unit="deg"/>
+      </AnalogIn>
+    </Actuator>
+    <Actuator ActuatorID="1" AxisID="1" BoardID="4" Type="Revolute">
+      <Drive>
+        <AmpsToBits Offset="32690" Scale="5242.8800"/>
+        <BitsToFeedbackAmps Offset="-6.219016" Scale=" 0.000190735"/>
+        <NmToAmps Scale="0.0350140056"/>
+        <MaxCurrent Unit="A" Value="0.943"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="0.000375000000000" Unit="deg"/>
+        <PositionLimitsSoft Lower="-45.0" Upper="64.0" Unit="deg"/>
+      </Encoder>
+      <AnalogBrake AxisID="1" BoardID="5">
+        <AmpsToBits Offset="33036" Scale="5242.88"/>
+        <BitsToFeedbackAmps Offset="-6.282914" Scale="0.00019073486328125"/>
+        <MaxCurrent Unit="A" Value="0.28"/>
+        <ReleaseCurrent Unit="A" Value="0.25"/>
+        <ReleaseTime Unit="s" Value="2"/>
+        <ReleasedCurrent Unit="A" Value="0.1"/>
+        <EngagedCurrent Unit="A" Value="0.0"/>
+      </AnalogBrake>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="-78.07122916" Scale="38.65185305" Unit="deg"/>
+      </AnalogIn>
+    </Actuator>
+    <Actuator ActuatorID="2" AxisID="2" BoardID="4" Type="Prismatic">
+      <Drive>
+        <AmpsToBits Offset="33326" Scale="-5242.8800"/>
+        <BitsToFeedbackAmps Offset="6.292015" Scale="-0.000190735"/>
+        <NmToAmps Scale="0.0083065799"/>
+        <MaxCurrent Unit="A" Value="0.670"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="-0.003571876534900" Unit="mm"/>
+        <PositionLimitsSoft Lower="0.0" Upper="255.0" Unit="mm"/>
+      </Encoder>
+      <AnalogBrake AxisID="2" BoardID="5">
+        <AmpsToBits Offset="32979" Scale="5242.88"/>
+        <BitsToFeedbackAmps Offset="-6.281427" Scale="0.00019073486328125"/>
+        <MaxCurrent Unit="A" Value="5."/><!-- Previous value was 1.1 --> 
+	      <ReleaseCurrent Unit="A" Value="1.6"/>
+        <ReleaseTime Unit="s" Value="5.0"/>
+	      <ReleasedCurrent Unit="A" Value="0.15"/>
+        <EngagedCurrent Unit="A" Value="0.0"/>
+      </AnalogBrake>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="422.42018104" Scale="-128.89662413" Unit="mm"/>
+      </AnalogIn>
+    </Actuator>
+    <Actuator ActuatorID="3" AxisID="3" BoardID="4" Type="Revolute">
+      <Drive>
+        <AmpsToBits Offset="32698" Scale="5242.8800"/>
+        <BitsToFeedbackAmps Offset="-6.218211" Scale=" 0.000190735"/>
+        <NmToAmps Scale="0.6730641413"/>
+        <MaxCurrent Unit="A" Value="0.590"/>
+      </Drive>
+      <Encoder VelocitySource="FIRMWARE">
+        <BitsToPosSI Scale="0.018740629685157" Unit="deg"/>
+        <PositionLimitsSoft Lower="-90.0" Upper="90.0" Unit="deg"/>
+      </Encoder>
+      <AnalogIn>
+        <BitsToVolts Offset="0" Scale="6.866455078125e-05"/>
+        <VoltsToPosSI Offset="99.05294362" Scale="-44.68217630" Unit="deg"/>
+      </AnalogIn>
+    </Actuator>
+    <Potentiometers>
+      <Tolerance Axis="0" Distance="5.0" Latency="0.01" Unit="deg"/>
+      <Tolerance Axis="1" Distance="5.0" Latency="0.01" Unit="deg"/>
+      <Tolerance Axis="2" Distance="5.0" Latency="0.01" Unit="mm"/>
+      <!-- BLAINE OANIA CHANGED 01/28/26 -->
+      <!-- Set Distance tolerance to 0 for ECM roll joint -->
+      <!-- Ref: mtsRobot1394.cpp L1240 -->
+      <Tolerance Axis="3" Distance="0." Latency="0.01" Unit="deg"/>
+    </Potentiometers>
+  </Robot>
+  <DigitalIn BitID="0" BoardID="4" Debounce="0.2" Name="ECM_arm_clutch" Pressed="1" Trigger="all"/>
+  <DigitalIn BitID="2" BoardID="4" Debounce="0.2" Name="ECM_SUJ_clutch" Pressed="1" Trigger="all"/>
+</Config>

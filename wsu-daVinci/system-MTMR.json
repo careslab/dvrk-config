@@ -1,0 +1,20 @@
+{
+    // see https://dvrk.readthedocs.io
+    "IOs":
+    [
+        {
+            "name": "IO1",
+            "port": "fw" // or udpfw or udp
+        }
+    ]
+    ,
+    "arms":
+    [
+        {
+            "name": "MTMR",
+            "type": "MTM",
+            "serial": "64623",
+            "IO": "IO1" // defined in IOs
+        }
+    ]
+}

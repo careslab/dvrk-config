@@ -1,0 +1,6 @@
+{
+    // see https://dvrk.readthedocs.io
+    "kinematic": "kinematic/MTML.json"
+    , "generation": "Classic"
+    // , "gravity_compensation": "gc-MTML-31183.json"
+}

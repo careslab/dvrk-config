@@ -1,0 +1,20 @@
+{
+    // see https://dvrk.readthedocs.io
+    "IOs":
+    [
+        {
+            "name": "IO1",
+            "port": "fw" // or udpfw or udp
+        }
+    ]
+    ,
+    "arms":
+    [
+        {
+            "name": "PSM1",
+            "type": "PSM",
+            "serial": "31521",
+            "IO": "IO1" // defined in IOs
+        }
+    ]
+}
